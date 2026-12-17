@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>即時字幕與錄音轉文字 — 候補登記</title>
+<meta name="description" content="邊說邊出雙語逐字稿，中文錯字先修正再翻譯；錄音上傳轉逐字稿、講者推斷、12種筆記模板。候補登記中，未正式收費、登記不扣款。">
+<meta property="og:title" content="即時字幕與錄音轉文字 — 候補登記"><meta property="og:description" content="會議、訪談、課程邊說邊出雙語逐字稿，整理成筆記。候補登記不扣款。"><meta property="og:type" content="website">
+<style>body{font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;margin:0;color:#1a1a2e;background:#f7f7fb;line-height:1.7}
+.wrap{max-width:880px;margin:0 auto;padding:24px 18px 60px}h1{font-size:32px;line-height:1.3}.sub{color:#555;font-size:18px}
+.card{background:#fff;border-radius:16px;padding:22px;margin:18px 0;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.plan{border:2px solid #e5e5ef;border-radius:14px;padding:18px}.plan.hot{border-color:#6c4cf1}
+.price{font-size:28px;font-weight:800}button,.btn{background:#6c4cf1;color:#fff;border:0;border-radius:10px;padding:13px 22px;font-size:17px;cursor:pointer;width:100%}
+input,select{width:100%;padding:12px;border:1px solid #ccc;border-radius:10px;font-size:16px;margin:6px 0 14px;box-sizing:border-box}
+label{font-weight:600}.note{color:#666;font-size:14px}.demo{display:grid;grid-template-columns:1fr 1fr;gap:12px}.demo div{background:#f2f0ff;border-radius:10px;padding:14px}
+@media(max-width:600px){.demo{grid-template-columns:1fr}h1{font-size:26px}}</style></head><body><div class="wrap">
+<h1>邊說邊出雙語逐字稿，<br>會議結束筆記也好了</h1>
+<p class="sub">即時字幕（中文錯字先依上下文修正、再翻譯，原文譯文左右對照）、錄音上傳轉逐字稿、AI 講者推斷、12 種筆記模板一鍵整理、四種下載。</p>
+<p><strong>目前候補登記中，尚未正式收費、登記不扣款。</strong>達門檻才會串接金流正式上線，不保證上線日期。</p>
+<div class="card"><h2>雙語逐字稿範例</h2><div class="demo">
+<div><b>原文（修正後）</b><br>[00:12] 講者1：我們先確認這季的出貨排程，S2612 的文件要跟 Ben 要齊。<br>[00:20] 講者2：OK, and the deadline is next Friday.</div>
+<div><b>譯文</b><br>[00:12] Speaker 1: Let's confirm this quarter's shipping schedule; documents for S2612 must be collected from Ben.<br>[00:20] 講者2：好的，截止日是下週五。</div></div>
+<p class="note">講者標示為 AI 依對話脈絡推斷，非聲紋辨識，可逐段改名。適用：會議、訪談、課程、跨國溝通。iPhone 麥克風即時功能待實機測試中，不宣稱完整支援。</p></div>
+<div class="card" id="pricing"><h2>定價（驗證期凍結，版本 2026-12-18）</h2><div class="plans">
+<div class="plan"><h3>免費</h3><div class="price">NT$0</div><p>每月 30 分鐘<br>即時字幕＋上傳轉錄</p></div>
+<div class="plan hot"><h3>Pro</h3><div class="price">NT$249<span style="font-size:15px">/月</span></div><p>每月 300 分鐘<br>雙語對照、講者推斷、12 模板、四種下載</p></div>
+<div class="plan"><h3>團隊</h3><div class="price">NT$599<span style="font-size:15px">/月</span></div><p>每月 1000 分鐘<br>Pro 全部功能＋團隊用量</p></div></div></div>
+<div class="card"><h2>候補登記</h2>
+<form id="waitlist">
+<label>Email</label><input type="email" name="email" required placeholder="you@example.com">
+<label>想訂的方案</label><select name="plan"><option>Pro NT$249/月</option><option>團隊 NT$599/月</option><option>免費版</option></select>
+<label>主要使用情境</label><select name="scenario"><option>會議</option><option>訪談</option><option>課程</option><option>跨國溝通</option><option>其他</option></select>
+<label>願付價格（每月）</label><select name="willing"><option>NT$249 以上</option><option>NT$599 以上</option><option>NT$149–248</option><option>只想免費用</option></select>
+<input type="text" name="_honey" style="display:none">
+<label style="font-weight:400"><input type="checkbox" required style="width:auto"> 我同意提供上述資料作為候補登記與產品通知用途。資料經第三方表單服務（FormSubmit）寄送至 bagi@muse.ai，保存至驗證結束後 90 天內刪除；如需刪除請寄信至 bagi@muse.ai。</label>
+<button type="submit">登記候補（不扣款）</button>
+<p class="note" id="msg"></p></form>
+<p class="note">登記後會收到確認信，點擊確認後才計入合格候補。表單送不出去時，請直接寄信至 bagi@muse.ai，註明方案與情境。</p></div>
+<div class="card"><h2>常見問題</h2>
+<p><b>現在登記會扣款嗎？</b>不會。尚未串接金流，登記只是表達意願。</p>
+<p><b>什麼時候上線？</b>兩週驗證（2026-12-18 至 2027-01-01）達門檻才進正式收費開發，不保證日期。</p>
+<p><b>iPhone 能用嗎？</b>網頁可開啟，麥克風即時字幕待實機測試中。</p></div>
+</div><script>
+const q=new URLSearchParams(location.search);let uid=localStorage.getItem('cap_uid');if(!uid){uid=Math.random().toString(36).slice(2)+Date.now();localStorage.setItem('cap_uid',uid)}
+const utm={utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||''};
+function beacon(ev){try{fetch('https://formsubmit.co/ajax/bagi@muse.ai',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'[funnel] '+ev,event:ev,uid,...utm})}).catch(()=>{})}catch(e){}}
+beacon('view');
+document.getElementById('pricing').addEventListener('click',()=>beacon('pricing_click'),{once:true});
+const form=document.getElementById('waitlist');form.addEventListener('focusin',()=>beacon('form_start'),{once:true});
+form.addEventListener('submit',async e=>{e.preventDefault();const fd=new FormData(form);const data=Object.fromEntries(fd.entries());
+data._subject='[候補] 即時字幕工具';data.uid=uid;Object.assign(data,utm);
+data._autoresponse='謝謝登記即時字幕與錄音轉文字候補！請回覆這封信任意內容完成確認，確認後才計入合格候補。尚未正式收費、登記不扣款。';
+const msg=document.getElementById('msg');msg.textContent='送出中…';
+try{const r=await fetch('https://formsubmit.co/ajax/bagi@muse.ai',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+if(!r.ok)throw new Error(r.status);msg.textContent='登記成功！請到信箱點確認信（回覆任意內容）完成確認。';beacon('submit');form.reset();}
+catch(err){msg.textContent='送出失敗，候補尚未登記成功。請直接寄信至 bagi@muse.ai，註明方案與情境。'}});
+</script></body></html>
