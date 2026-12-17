@@ -28,7 +28,7 @@ label{font-weight:600}.note{color:#666;font-size:14px}.demo{display:grid;grid-te
 <label>主要使用情境</label><select name="scenario"><option>會議</option><option>訪談</option><option>課程</option><option>跨國溝通</option><option>其他</option></select>
 <label>願付價格（每月）</label><select name="willing"><option>NT$249 以上</option><option>NT$599 以上</option><option>NT$149–248</option><option>只想免費用</option></select>
 <input type="text" name="_honey" style="display:none">
-<label style="font-weight:400"><input type="checkbox" required style="width:auto"> 我同意提供上述資料作為候補登記與產品通知用途。資料經第三方表單服務（FormSubmit）寄送至 bagi@muse.ai，保存至驗證結束後 90 天內刪除；如需刪除請寄信至 bagi@muse.ai。</label>
+<label style="font-weight:400"><input type="checkbox" required style="width:auto"> 我同意提供上述資料作為候補登記與產品通知用途。資料將開啟你的郵件 App 寄送至 bagi@muse.ai，保存至驗證結束後 90 天內刪除；如需刪除請寄信至 bagi@muse.ai。</label>
 <button type="submit">登記候補（不扣款）</button>
 <p class="note" id="msg"></p></form>
 <p class="note">登記後會收到確認信，點擊確認後才計入合格候補。表單送不出去時，請直接寄信至 bagi@muse.ai，註明方案與情境。</p></div>
@@ -43,11 +43,8 @@ function beacon(ev){try{fetch('https://formsubmit.co/ajax/bagi@muse.ai',{method:
 beacon('view');
 document.getElementById('pricing').addEventListener('click',()=>beacon('pricing_click'),{once:true});
 const form=document.getElementById('waitlist');form.addEventListener('focusin',()=>beacon('form_start'),{once:true});
-form.addEventListener('submit',async e=>{e.preventDefault();const fd=new FormData(form);const data=Object.fromEntries(fd.entries());
-data._subject='[候補] 即時字幕工具';data.uid=uid;Object.assign(data,utm);
-data._autoresponse='謝謝登記即時字幕與錄音轉文字候補！請回覆這封信任意內容完成確認，確認後才計入合格候補。尚未正式收費、登記不扣款。';
-const msg=document.getElementById('msg');msg.textContent='送出中…';
-try{const r=await fetch('https://formsubmit.co/ajax/bagi@muse.ai',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
-if(!r.ok)throw new Error(r.status);msg.textContent='登記成功！請到信箱點確認信（回覆任意內容）完成確認。';beacon('submit');form.reset();}
-catch(err){msg.textContent='送出失敗，候補尚未登記成功。請直接寄信至 bagi@muse.ai，註明方案與情境。'}});
+form.addEventListener('submit',e=>{e.preventDefault();const fd=new FormData(form);const d=Object.fromEntries(fd.entries());
+const body=['候補登記','Email: '+d.email,'方案: '+d.plan,'情境: '+d.scenario,'願付: '+d.willing,'來源: '+(utm.utm_source||'direct')+'/'+(utm.utm_content||'')].join('\n');
+location.href='mailto:bagi@muse.ai?subject='+encodeURIComponent('[候補] 即時字幕工具')+'&body='+encodeURIComponent(body);
+document.getElementById('msg').textContent='已開啟郵件 App，請按寄出完成登記；寄出後你會收到確認回覆。';beacon('submit_mailto');});
 </script></body></html>
